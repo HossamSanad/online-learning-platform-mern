@@ -35,6 +35,10 @@ Card payments, currency conversion and emails use external services (Stripe, ope
 
 The screenshots show the demo data from `npm run seed`.
 
+## Architecture
+
+![Architecture: React SPA in the browser, Express API with auth middleware, controllers and app.js routes, Mongoose models, MongoDB, and optional Stripe, exchange-rate and SMTP services](docs/architecture.drawio.svg)
+
 ## Tech stack
 
 | Layer | Technology |
